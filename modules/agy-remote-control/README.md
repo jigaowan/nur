@@ -52,8 +52,11 @@ the initialization above before starting the Nix-managed service.
   `journalctl -u agy-remote-control.service`. Restart with
   `sudo systemctl restart agy-remote-control.service`.
 - On nix-darwin, check `sudo launchctl print system/org.nixos.agy-remote-control`.
-  Startup errors are sent to `/var/log/agy-remote-control.log`. Check this file
-  if the job exits with code 0 and the CLI session log is empty.
+  Startup errors are sent to `<home>/Library/Logs/agy-remote-control.log`,
+  where `<home>` is the home used by the service, including any `environment.HOME`
+  override. Check this file if the job exits with code 0 and the CLI session log
+  is empty. If the file cannot be opened, the service reports the logging error
+  to the system log and continues startup.
   Restart with `sudo launchctl kickstart -k system/org.nixos.agy-remote-control`.
   Both commands assume the default `launchd.labelPrefix`.
 

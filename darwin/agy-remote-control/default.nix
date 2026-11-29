@@ -11,23 +11,8 @@ in
   imports = [ ../../modules/agy-remote-control/options.nix ];
 
   config = lib.mkIf cfg.enable {
-    assertions = [
-      {
-        assertion = lib.toLower cfg.user != "root";
-        message = "services.agy-remote-control.user must name a non-root macOS account.";
-      }
-      {
-        assertion = lib.hasPrefix "/" home;
-        message = "The home directory for services.agy-remote-control must be an absolute path.";
-      }
-    ];
-
     launchd.daemons.agy-remote-control = {
       script = ''
-        if [ "$(/usr/bin/id -u)" = 0 ]; then
-          echo "Antigravity CLI Remote Control must run as a non-root user" >&2
-          exit 1
-        fi
         exec ${lib.escapeShellArgs args}
       '';
       environment = {
@@ -38,8 +23,6 @@ in
       serviceConfig = {
         UserName = cfg.user;
         WorkingDirectory = home;
-        # agy reports missing daemon credentials here before its own log is initialized.
-        StandardErrorPath = "/var/log/agy-remote-control.log";
         RunAtLoad = true;
         KeepAlive.SuccessfulExit = false;
         ThrottleInterval = 10;

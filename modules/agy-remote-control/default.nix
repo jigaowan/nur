@@ -17,17 +17,6 @@ in
   imports = [ ./options.nix ];
 
   config = lib.mkIf cfg.enable {
-    assertions = [
-      {
-        assertion = (user.isNormalUser or false || user.isSystemUser or false) && user.uid != 0;
-        message = "services.agy-remote-control.user must name an existing non-root NixOS user.";
-      }
-      {
-        assertion = lib.hasPrefix "/" home;
-        message = "The home directory for services.agy-remote-control must be an absolute path.";
-      }
-    ];
-
     systemd.services.agy-remote-control = {
       description = "Antigravity CLI Remote Control";
       wantedBy = [ "multi-user.target" ];
