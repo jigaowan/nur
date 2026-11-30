@@ -7,7 +7,7 @@
   gtk3,
   gdk-pixbuf,
   glib,
-  xorg,
+  libx11,
   webkitgtk_4_1,
   libsoup_3,
   sources,
@@ -41,7 +41,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     gtk3
     gdk-pixbuf
     glib
-    xorg.libX11
+    libx11
     webkitgtk_4_1
     libsoup_3
   ];
