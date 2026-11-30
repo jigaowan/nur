@@ -20,9 +20,7 @@ in
 
     launchd.user.agents.agy-remote-control = {
       managedBy = "services.agy-remote-control.enable";
-      script = ''
-        exec ${lib.escapeShellArgs args}
-      '';
+      command = lib.escapeShellArgs args;
       environment = {
         HOME = home;
         PATH = "/run/current-system/sw/bin:/usr/bin:/bin:/usr/sbin:/sbin";
