@@ -18,7 +18,10 @@ in
     user = lib.mkOption {
       type = lib.types.nonEmptyStr;
       example = "alice";
-      description = "Existing non-root account used to run the service and initialize its daemon credentials.";
+      description = ''
+        Existing non-root account used to run the service and initialize its daemon credentials.
+        On macOS, this must match {option}`system.primaryUser`.
+      '';
     };
 
     instanceName = lib.mkOption {

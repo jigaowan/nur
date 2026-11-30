@@ -11,7 +11,15 @@ in
   imports = [ ../../modules/agy-remote-control/options.nix ];
 
   config = lib.mkIf cfg.enable {
-    launchd.daemons.agy-remote-control = {
+    assertions = [
+      {
+        assertion = cfg.user == config.system.primaryUser;
+        message = "services.agy-remote-control.user must match system.primaryUser on macOS because nix-darwin installs the LaunchAgent for that user.";
+      }
+    ];
+
+    launchd.user.agents.agy-remote-control = {
+      managedBy = "services.agy-remote-control.enable";
       script = ''
         exec ${lib.escapeShellArgs args}
       '';
@@ -21,7 +29,7 @@ in
       }
       // cfg.environment;
       serviceConfig = {
-        UserName = cfg.user;
+        LimitLoadToSessionType = "Aqua";
         WorkingDirectory = home;
         RunAtLoad = true;
         KeepAlive.SuccessfulExit = false;
