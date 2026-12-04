@@ -220,6 +220,14 @@
       sha256 = "sha256-UbJU9dWgqDsBTaY117ZhQbOWeYyvNrZwJCwMDnJaMDM=";
     };
   };
+  rex = {
+    pname = "rex";
+    version = "1.0.0-2275";
+    src = fetchurl {
+      url = "https://blob.superlogical.com/public/rex-app/stable/Rex-1.0.0-2275.dmg";
+      sha256 = "sha256-bDkZ7sG1zKglqY/LvMSTadlmOuCRzz7IHbShTUCkbb0=";
+    };
+  };
   scanocr-client = {
     pname = "scanocr-client";
     version = "client/v0.1.1";

@@ -401,6 +401,21 @@
         },
         "version": "wineland-11.0-20261202"
     },
+    "rex": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "rex",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-bDkZ7sG1zKglqY/LvMSTadlmOuCRzz7IHbShTUCkbb0=",
+            "type": "url",
+            "url": "https://blob.superlogical.com/public/rex-app/stable/Rex-1.0.0-2275.dmg"
+        },
+        "version": "1.0.0-2275"
+    },
     "scanocr-client": {
         "cargoLock": null,
         "date": null,

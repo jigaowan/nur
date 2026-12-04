@@ -51,6 +51,7 @@ let
     magpie = callPackage ./pkgs/magpie { };
     caddy-with-dns = callPackage ./pkgs/caddy-with-dns { };
     pod-hub = callPackage ./pkgs/pod-hub { };
+    rex = callPackage ./pkgs/rex { };
   };
 in
 myPkgs

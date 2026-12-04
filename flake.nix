@@ -1,7 +1,9 @@
 {
   description = "My personal NUR repository";
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
-  outputs = { self, nixpkgs }:
+  inputs.rex.url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
+  inputs.rex.inputs.nixpkgs.follows = "nixpkgs";
+  outputs = { self, nixpkgs, rex }:
     let
       systems = [
         "x86_64-linux"
@@ -12,12 +14,24 @@
       forAllSystems = f: nixpkgs.lib.genAttrs systems (system: f system);
     in
     {
-      legacyPackages = forAllSystems (system: import ./default.nix {
+      legacyPackages = forAllSystems (system: (import ./default.nix {
         pkgs = import nixpkgs { inherit system; };
+      }) // nixpkgs.lib.optionalAttrs (nixpkgs.lib.hasSuffix "-linux" system) {
+        rex-server = rex.packages.${system}.rex;
       });
-      packages = forAllSystems (system: nixpkgs.lib.filterAttrs (_: v: nixpkgs.lib.isDerivation v) self.legacyPackages.${system});
+      packages = forAllSystems (system: builtins.removeAttrs self.legacyPackages.${system} [
+        "lib" "modules" "overlays" "sources"
+      ]);
       nixosModules = {
-        default = ./modules;
+        default = {
+          imports = [ ./modules rex.nixosModules.default ];
+          nixpkgs.overlays = [
+            (final: prev: {
+              rex-server = rex.packages.${final.stdenv.hostPlatform.system}.rex;
+            })
+          ];
+        };
+        rex = rex.nixosModules.default;
         agy-remote-control = ./modules/agy-remote-control;
         pod-hub = ./modules/pod-hub;
       };
@@ -29,6 +43,8 @@
         lego-acme = ./darwin/lego-acme;
         pod-hub = ./darwin/pod-hub;
       };
-      overlays = { default = import ./overlay.nix; };
+      overlays.default = nixpkgs.lib.composeExtensions (import ./overlay.nix) (final: prev: {
+          rex-server = rex.packages.${final.stdenv.hostPlatform.system}.rex;
+        });
     };
 }

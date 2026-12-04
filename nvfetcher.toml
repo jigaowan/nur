@@ -119,6 +119,11 @@ src.github = "yetone/magpie-releases"
 src.prefix = "v"
 fetch.url = "https://github.com/yetone/magpie-releases/releases/download/v$ver/magpie-darwin-arm64.dmg"
 
+[rex]
+src.webpage = "https://www.superlogical.com/rex/docs/installation"
+src.regex = 'filename:"Rex-([0-9.]+-[0-9]+)\.dmg"'
+fetch.url = "https://blob.superlogical.com/public/rex-app/stable/Rex-$ver.dmg"
+
 [magpie-x86_64-linux]
 src.github = "yetone/magpie-releases"
 src.prefix = "v"
