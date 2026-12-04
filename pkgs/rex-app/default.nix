@@ -1,6 +1,6 @@
 { lib, stdenvNoCC, sources, undmg }:
 stdenvNoCC.mkDerivation {
-  pname = "rex";
+  pname = "rex-app";
   inherit (sources.rex) version src;
   nativeBuildInputs = [ undmg ];
   sourceRoot = "Rex.app";
