@@ -23,11 +23,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-IBSSKMumtKCP14JRxkq2DbFyZUlaL7PQPRWWvCmsWrU=",
+            "sha256": "sha256-kR28LAR82pv3/XDjg/5Nb2ylfQUdFxBKGzV+1wukrBg=",
             "type": "url",
-            "url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.26/agy_cli_mac_arm64.tar.gz"
+            "url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.27/agy_cli_mac_arm64.tar.gz"
         },
-        "version": "1.5.26"
+        "version": "1.5.27"
     },
     "antigravity-cli-aarch64-linux": {
         "cargoLock": null,
@@ -38,11 +38,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-dc5shEPoBBoWXdad9ZAXhGPtBMRZ1DWgP4tjjhqFYeY=",
+            "sha256": "sha256-vUi3xNgTR1IhVA7Q3G4be9xUA/enVC2rCn9CC9RK5U0=",
             "type": "url",
-            "url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.26/agy_cli_linux_arm64.tar.gz"
+            "url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.27/agy_cli_linux_arm64.tar.gz"
         },
-        "version": "1.5.26"
+        "version": "1.5.27"
     },
     "antigravity-cli-x86_64-darwin": {
         "cargoLock": null,
@@ -53,11 +53,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-wkdzgamEcFBZxm9g5biWmaJRljMkIFPU6PdDGt2SgMI=",
+            "sha256": "sha256-tvlTSxzzG5ybucNCxhcf7L8xnHie8hroUYMlz68p4/k=",
             "type": "url",
-            "url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.26/agy_cli_mac_x64.tar.gz"
+            "url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.27/agy_cli_mac_x64.tar.gz"
         },
-        "version": "1.5.26"
+        "version": "1.5.27"
     },
     "antigravity-cli-x86_64-linux": {
         "cargoLock": null,
@@ -68,11 +68,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-2Jwba9tVaV8QgmXet8Ukzxotk6PTJdIzdrDFPDhfkLA=",
+            "sha256": "sha256-cmW5sc5o/OTlsp4SvPuyxnoExnXVsfdpjtbWk+k0ItI=",
             "type": "url",
-            "url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.26/agy_cli_linux_x64.tar.gz"
+            "url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.27/agy_cli_linux_x64.tar.gz"
         },
-        "version": "1.5.26"
+        "version": "1.5.27"
     },
     "anytls-go": {
         "cargoLock": null,
@@ -119,11 +119,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-vUpvTorrTNQt295Th7yUcW0GSaWRpmVwcJcaWy+0VLs=",
+            "sha256": "sha256-Beyb3/9Y5FBxrSjwaH+YsgtrEL6PCGsSvPWwkxITcsc=",
             "type": "url",
-            "url": "https://registry.npmjs.org/cf/-/cf-1.0.0-rc.9.tgz"
+            "url": "https://registry.npmjs.org/cf/-/cf-1.0.0.tgz"
         },
-        "version": "1.0.0-rc.9"
+        "version": "1.0.0"
     },
     "codex-bin-aarch64-darwin": {
         "cargoLock": null,
@@ -134,11 +134,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-YGE/T5LTGf/DBluMB7sTOQaerse44pBQxprtH1kiTvU=",
+            "sha256": "sha256-uUXYiqUTxuqnu4ys+OgWIuh2U+crIFurrNiWI2IACRU=",
             "type": "url",
-            "url": "https://releases.openai.com/codex/releases/0.174.0/codex-package-aarch64-apple-darwin.tar.gz"
+            "url": "https://releases.openai.com/codex/releases/0.175.0/codex-package-aarch64-apple-darwin.tar.gz"
         },
-        "version": "0.174.0"
+        "version": "0.175.0"
     },
     "codex-bin-aarch64-linux": {
         "cargoLock": null,
@@ -149,11 +149,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-nxuzEqlYF4rD4IocrbOanxp+qo20neaRCOU8RQCl6Qo=",
+            "sha256": "sha256-bq4QS/b+nbCrJUm9JBU0M+PNhQcqj5pgjeQHHUmZLJg=",
             "type": "url",
-            "url": "https://releases.openai.com/codex/releases/0.174.0/codex-package-aarch64-unknown-linux-musl.tar.gz"
+            "url": "https://releases.openai.com/codex/releases/0.175.0/codex-package-aarch64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.174.0"
+        "version": "0.175.0"
     },
     "codex-bin-x86_64-darwin": {
         "cargoLock": null,
@@ -164,11 +164,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-5C1Q8pvcUE6piBPzBXoDpWuAaxrZcqOJsnvYalKL+is=",
+            "sha256": "sha256-qQiFoIWslSKT+HzpjlIZSL+c2ySC4AOna8ZKhi5nkyw=",
             "type": "url",
-            "url": "https://releases.openai.com/codex/releases/0.174.0/codex-package-x86_64-apple-darwin.tar.gz"
+            "url": "https://releases.openai.com/codex/releases/0.175.0/codex-package-x86_64-apple-darwin.tar.gz"
         },
-        "version": "0.174.0"
+        "version": "0.175.0"
     },
     "codex-bin-x86_64-linux": {
         "cargoLock": null,
@@ -179,11 +179,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-w1TQhxRSFUnxt/aN4AwezqsWcu9iH0IegDugVqelEBM=",
+            "sha256": "sha256-ue5Bt5wmyDFwAYKPxt1Oows4yLGR7FOujVa/MUhnIoE=",
             "type": "url",
-            "url": "https://releases.openai.com/codex/releases/0.174.0/codex-package-x86_64-unknown-linux-musl.tar.gz"
+            "url": "https://releases.openai.com/codex/releases/0.175.0/codex-package-x86_64-unknown-linux-musl.tar.gz"
         },
-        "version": "0.174.0"
+        "version": "0.175.0"
     },
     "duckstation": {
         "cargoLock": null,
@@ -209,11 +209,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-JMgMkg3ppzJPDiyCIGl9IIiTtjnX6opQU0KURMc+DBk=",
+            "sha256": "sha256-u+vpalHVK8/9E7NyyR+hjr48haTHWwZGuqxFGgVnRws=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5948/magpie-darwin-arm64.dmg"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6055/magpie-darwin-arm64.dmg"
         },
-        "version": "0.1.5948"
+        "version": "0.1.6055"
     },
     "magpie-aarch64-linux": {
         "cargoLock": null,
@@ -224,11 +224,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-B4Kgcf5fUiToVifbO0b11JCiojF0dm/LFiLX8+Uj/iE=",
+            "sha256": "sha256-rXosO1JUPL4uifEyl2EOfZxL7iseTzlQT6jdzIttuiw=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5948/magpie-linux-arm64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6055/magpie-linux-arm64"
         },
-        "version": "0.1.5948"
+        "version": "0.1.6055"
     },
     "magpie-cli-aarch64-darwin": {
         "cargoLock": null,
@@ -239,11 +239,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-OFyqGbqigzGYQzGXWVrqopf95TSBFPRKkjPzx/4Ktvk=",
+            "sha256": "sha256-2f5uVJj/SBa6sfdEr/PWe2n8sHDdqTGexUaGcLwIeMk=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5948/magpie-cli-darwin-arm64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6055/magpie-cli-darwin-arm64"
         },
-        "version": "0.1.5948"
+        "version": "0.1.6055"
     },
     "magpie-cli-aarch64-linux": {
         "cargoLock": null,
@@ -254,11 +254,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Bt7w9+yoaRGY86vyqDW0TJSzy83bvxo66sRvm53Fb98=",
+            "sha256": "sha256-ASBeS49WNqqFrXDoghV7L5y3VGDY9jPa8oDjxbd6vPM=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5948/magpie-cli-linux-arm64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6055/magpie-cli-linux-arm64"
         },
-        "version": "0.1.5948"
+        "version": "0.1.6055"
     },
     "magpie-cli-x86_64-darwin": {
         "cargoLock": null,
@@ -269,11 +269,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-zmONrQ7CW4ewqa7WglUmuOt+Mw/82yO6p1+BG/BvPzY=",
+            "sha256": "sha256-P71ft1lc3PRA3uFzbKO0dVovKlZLmNuQ86wdFBXHRWU=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5948/magpie-cli-darwin-amd64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6055/magpie-cli-darwin-amd64"
         },
-        "version": "0.1.5948"
+        "version": "0.1.6055"
     },
     "magpie-cli-x86_64-linux": {
         "cargoLock": null,
@@ -284,11 +284,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-VYXNMyA9Zzm292GSMA2OFDDwAknJqCJkq4446FCxdjU=",
+            "sha256": "sha256-ZK7pHjGj3GVSoTwzu35w+UFmrEU29VvUOGNx2IHdtWU=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5948/magpie-cli-linux-amd64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6055/magpie-cli-linux-amd64"
         },
-        "version": "0.1.5948"
+        "version": "0.1.6055"
     },
     "magpie-x86_64-linux": {
         "cargoLock": null,
@@ -299,11 +299,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-k/ZLvPw8qY6HjsajwsSR1Uc6iRcMGTDEaUoFmhFNlWk=",
+            "sha256": "sha256-67hEF1c10H8PBWDqN2GXg9RqNvwSkX4wtiD5sHm9N+o=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.5948/magpie-linux-amd64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6055/magpie-linux-amd64"
         },
-        "version": "0.1.5948"
+        "version": "0.1.6055"
     },
     "path-of-building": {
         "cargoLock": null,
@@ -314,11 +314,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-dS+sTeUO+jgVWkIqQ27JHehEJMACXH4Y51qyo25Z0hI=",
+            "sha256": "sha256-Ad/vvm039c45dmWgxA8Ahre0tjBrOsmmvhHBtnBJLf8=",
             "type": "url",
-            "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding/releases/download/v2.69.0/PathOfBuildingCommunity-Portable.zip"
+            "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding/releases/download/v2.69.1/PathOfBuildingCommunity-Portable.zip"
         },
-        "version": "v2.69.0"
+        "version": "v2.69.1"
     },
     "pod-hub": {
         "cargoLock": null,
@@ -466,11 +466,11 @@
             "name": null,
             "owner": "MobAI-App",
             "repo": "simslim",
-            "rev": "v0.15.0",
-            "sha256": "sha256-Cgm7hp3LBw635taWCQZypiDC1i8Qb4WVZL64g2jewwg=",
+            "rev": "v0.16.0",
+            "sha256": "sha256-xUatN5axEfOv8cxUsl8DWr+qTctFrPQpWLalTadk5ZE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.15.0"
+        "version": "v0.16.0"
     }
 }
