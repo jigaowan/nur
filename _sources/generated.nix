@@ -67,42 +67,42 @@
   };
   cloudflare-cf = {
     pname = "cloudflare-cf";
-    version = "1.0.0";
+    version = "1.1.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/cf/-/cf-1.0.0.tgz";
-      sha256 = "sha256-Beyb3/9Y5FBxrSjwaH+YsgtrEL6PCGsSvPWwkxITcsc=";
+      url = "https://registry.npmjs.org/cf/-/cf-1.1.0.tgz";
+      sha256 = "sha256-wYLtRZguI/UO6I8MdWArikDXdaa4R/K3xPBf543B4IE=";
     };
   };
   codex-bin-aarch64-darwin = {
     pname = "codex-bin-aarch64-darwin";
-    version = "0.175.0";
+    version = "0.177.1";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.175.0/codex-package-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-uUXYiqUTxuqnu4ys+OgWIuh2U+crIFurrNiWI2IACRU=";
+      url = "https://releases.openai.com/codex/releases/0.177.1/codex-package-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-Gik1FcJ8cghQSCnyfM29/y1nBhxNmviPhIRV6dNkjQI=";
     };
   };
   codex-bin-aarch64-linux = {
     pname = "codex-bin-aarch64-linux";
-    version = "0.175.0";
+    version = "0.177.1";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.175.0/codex-package-aarch64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-bq4QS/b+nbCrJUm9JBU0M+PNhQcqj5pgjeQHHUmZLJg=";
+      url = "https://releases.openai.com/codex/releases/0.177.1/codex-package-aarch64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-BST1HEqKcK99NLIz/mN/t2YoO2qpgD9z1Nm78NjN4wU=";
     };
   };
   codex-bin-x86_64-darwin = {
     pname = "codex-bin-x86_64-darwin";
-    version = "0.175.0";
+    version = "0.177.1";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.175.0/codex-package-x86_64-apple-darwin.tar.gz";
-      sha256 = "sha256-qQiFoIWslSKT+HzpjlIZSL+c2ySC4AOna8ZKhi5nkyw=";
+      url = "https://releases.openai.com/codex/releases/0.177.1/codex-package-x86_64-apple-darwin.tar.gz";
+      sha256 = "sha256-Sg/eTLbrqHTPcY/MtJAMdkgAGtUaYYupxekoLqNJWR4=";
     };
   };
   codex-bin-x86_64-linux = {
     pname = "codex-bin-x86_64-linux";
-    version = "0.175.0";
+    version = "0.177.1";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.175.0/codex-package-x86_64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-ue5Bt5wmyDFwAYKPxt1Oows4yLGR7FOujVa/MUhnIoE=";
+      url = "https://releases.openai.com/codex/releases/0.177.1/codex-package-x86_64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-rd3aVOSGpB44twB3HUuw2hodUcx3orV9vQ6/sI8Gq/M=";
     };
   };
   duckstation = {
@@ -115,58 +115,58 @@
   };
   magpie = {
     pname = "magpie";
-    version = "0.1.6094";
+    version = "0.1.6183";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6094/magpie-darwin-arm64.dmg";
-      sha256 = "sha256-//V53wwh9y5rEiAmV93xl/xnoxSzDIkh1iE4VNn03Go=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6183/magpie-darwin-arm64.dmg";
+      sha256 = "sha256-R4Nto+MEdfX4C5CK/8CjHWoBFPVFF045An5lyza4/eI=";
     };
   };
   magpie-aarch64-linux = {
     pname = "magpie-aarch64-linux";
-    version = "0.1.6094";
+    version = "0.1.6183";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6094/magpie-linux-arm64";
-      sha256 = "sha256-nBVRozJyKKdN4DS18/n8gUcff3nthmVVgNrPRY7q+Ms=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6183/magpie-linux-arm64";
+      sha256 = "sha256-Gtu+cJKWmiUGdcnNTWbw2pCDZjSJ1URclxxkT0OyXJ8=";
     };
   };
   magpie-cli-aarch64-darwin = {
     pname = "magpie-cli-aarch64-darwin";
-    version = "0.1.6094";
+    version = "0.1.6183";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6094/magpie-cli-darwin-arm64";
-      sha256 = "sha256-6fGpD+R7tI7mSr7UGiWmFg7Y2NxoTXvXAeg0wIPVWms=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6183/magpie-cli-darwin-arm64";
+      sha256 = "sha256-ZV9YoNIbvNR24TOi1/jm3XaYnQ4iotvqmRF6Ar/WZpc=";
     };
   };
   magpie-cli-aarch64-linux = {
     pname = "magpie-cli-aarch64-linux";
-    version = "0.1.6094";
+    version = "0.1.6183";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6094/magpie-cli-linux-arm64";
-      sha256 = "sha256-XLYKdlv7NKuRa/v2zS3Sk+cH5K1f9UXeWpaYswyh3Vg=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6183/magpie-cli-linux-arm64";
+      sha256 = "sha256-FO5bJRqYwCW303DqsayKanazcY7YAUXaOmW9GM3i1rk=";
     };
   };
   magpie-cli-x86_64-darwin = {
     pname = "magpie-cli-x86_64-darwin";
-    version = "0.1.6094";
+    version = "0.1.6183";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6094/magpie-cli-darwin-amd64";
-      sha256 = "sha256-6er8cQEG+/hIHtUnwpOGVWobOPD7zU2ynx7L/9UhqA4=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6183/magpie-cli-darwin-amd64";
+      sha256 = "sha256-Sw+FhFRE0KzF/sSppYE6hbHZ8Hi69AvDEdDGpUrVJ3g=";
     };
   };
   magpie-cli-x86_64-linux = {
     pname = "magpie-cli-x86_64-linux";
-    version = "0.1.6094";
+    version = "0.1.6183";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6094/magpie-cli-linux-amd64";
-      sha256 = "sha256-CnWEJozJnQrec8YIfEIcRq2HFPP2wYAOrr4g0zFLwTI=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6183/magpie-cli-linux-amd64";
+      sha256 = "sha256-8QEEVkacFAAIqxBPglqCornKzBzc2VnhqecBabryzls=";
     };
   };
   magpie-x86_64-linux = {
     pname = "magpie-x86_64-linux";
-    version = "0.1.6094";
+    version = "0.1.6183";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6094/magpie-linux-amd64";
-      sha256 = "sha256-varPn3fBua/Jf4hLJZohst2rElYxz0vW0a789i8PisM=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6183/magpie-linux-amd64";
+      sha256 = "sha256-NHXPsEuJv+giYF9NqKvIHPzFss+wvj8Vb6lAeNjzDCo=";
     };
   };
   path-of-building = {
