@@ -138,3 +138,11 @@ fetch.url = "https://github.com/yetone/magpie-releases/releases/download/v$ver/m
 src.github_tag = "jigaowan/pod-hub"
 src.include_regex = "^v[0-9]+([.][0-9]+)*$"
 fetch.github = "jigaowan/pod-hub"
+
+[yt-dlp]
+src.pypi = "yt-dlp"
+fetch.url = "https://files.pythonhosted.org/packages/py3/y/yt-dlp/yt_dlp-$ver-py3-none-any.whl"
+
+[yt-dlp-ejs]
+src.pypi = "yt-dlp-ejs"
+fetch.url = "https://files.pythonhosted.org/packages/py3/y/yt-dlp-ejs/yt_dlp_ejs-$ver-py3-none-any.whl"

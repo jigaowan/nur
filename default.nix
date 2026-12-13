@@ -50,7 +50,8 @@ let
     cloudflare-cf = callPackage ./pkgs/cloudflare-cf { };
     magpie = callPackage ./pkgs/magpie { };
     caddy-with-dns = callPackage ./pkgs/caddy-with-dns { };
-    pod-hub = callPackage ./pkgs/pod-hub { };
+    yt-dlp-latest = pkgs.lib.callPackageWith allPkgs ./pkgs/yt-dlp-latest { };
+    pod-hub = callPackage ./pkgs/pod-hub { yt-dlp = yt-dlp-latest; };
     rex-app = callPackage ./pkgs/rex-app { };
   };
 in

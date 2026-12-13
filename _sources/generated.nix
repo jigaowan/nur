@@ -179,13 +179,13 @@
   };
   pod-hub = {
     pname = "pod-hub";
-    version = "v2.1.1";
+    version = "v2.2.0";
     src = fetchFromGitHub {
       owner = "jigaowan";
       repo = "pod-hub";
-      rev = "v2.1.1";
+      rev = "v2.2.0";
       fetchSubmodules = false;
-      sha256 = "sha256-unx/Ip6aLBFk+7ZkJ2aEWRk0lVnMXwXQmE29Ys1Kiis=";
+      sha256 = "sha256-iiru6st+gsbvMJ4dhy7B8c0vke/PbmczgLTqqQ4LQQw=";
     };
   };
   proton-cachyos = {
@@ -256,6 +256,22 @@
       rev = "v0.16.0";
       fetchSubmodules = false;
       sha256 = "sha256-xUatN5axEfOv8cxUsl8DWr+qTctFrPQpWLalTadk5ZE=";
+    };
+  };
+  yt-dlp = {
+    pname = "yt-dlp";
+    version = "2026.12.12";
+    src = fetchurl {
+      url = "https://files.pythonhosted.org/packages/py3/y/yt-dlp/yt_dlp-2026.12.12-py3-none-any.whl";
+      sha256 = "sha256-drE+VIXzSEG/EIB74RA7udjgVRwK75rtv9Do62nZ2XQ=";
+    };
+  };
+  yt-dlp-ejs = {
+    pname = "yt-dlp-ejs";
+    version = "0.9.0";
+    src = fetchurl {
+      url = "https://files.pythonhosted.org/packages/py3/y/yt-dlp-ejs/yt_dlp_ejs-0.9.0-py3-none-any.whl";
+      sha256 = "sha256-JmRePG74z5/h7Nmfu8VsTiVx7gDQ5AW/BCuM7u1VZZs=";
     };
   };
 }

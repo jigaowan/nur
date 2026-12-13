@@ -45,7 +45,12 @@ in
       description = "Absolute path for published podcast folders.";
     };
 
-    ytdlpPackage = lib.mkPackageOption pkgs "yt-dlp" { };
+    ytdlpPackage = lib.mkOption {
+      type = lib.types.package;
+      default = pkgs.yt-dlp-latest or pkgs.yt-dlp;
+      defaultText = lib.literalExpression "pkgs.yt-dlp-latest or pkgs.yt-dlp";
+      description = "yt-dlp package used by Pod Hub.";
+    };
 
     ytdlpPython = lib.mkOption {
       type = lib.types.nullOr lib.types.str;

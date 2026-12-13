@@ -334,12 +334,12 @@
             "name": null,
             "owner": "jigaowan",
             "repo": "pod-hub",
-            "rev": "v2.1.1",
-            "sha256": "sha256-unx/Ip6aLBFk+7ZkJ2aEWRk0lVnMXwXQmE29Ys1Kiis=",
+            "rev": "v2.2.0",
+            "sha256": "sha256-iiru6st+gsbvMJ4dhy7B8c0vke/PbmczgLTqqQ4LQQw=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.1.1"
+        "version": "v2.2.0"
     },
     "proton-cachyos": {
         "cargoLock": null,
@@ -472,5 +472,35 @@
             "type": "github"
         },
         "version": "v0.16.0"
+    },
+    "yt-dlp": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "yt-dlp",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-drE+VIXzSEG/EIB74RA7udjgVRwK75rtv9Do62nZ2XQ=",
+            "type": "url",
+            "url": "https://files.pythonhosted.org/packages/py3/y/yt-dlp/yt_dlp-2026.12.12-py3-none-any.whl"
+        },
+        "version": "2026.12.12"
+    },
+    "yt-dlp-ejs": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "yt-dlp-ejs",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-JmRePG74z5/h7Nmfu8VsTiVx7gDQ5AW/BCuM7u1VZZs=",
+            "type": "url",
+            "url": "https://files.pythonhosted.org/packages/py3/y/yt-dlp-ejs/yt_dlp_ejs-0.9.0-py3-none-any.whl"
+        },
+        "version": "0.9.0"
     }
 }
