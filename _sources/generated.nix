@@ -75,34 +75,34 @@
   };
   codex-bin-aarch64-darwin = {
     pname = "codex-bin-aarch64-darwin";
-    version = "0.177.3";
+    version = "0.177.4";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.177.3/codex-package-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-XNf8R1K3+QQ/y78Abr47xzPHFx7lzb8Rb9Q98ZSblzY=";
+      url = "https://releases.openai.com/codex/releases/0.177.4/codex-package-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-O96HlpJKJrp6QkrKdsc5Y0utSVUX1gW3EtvwocVlwyw=";
     };
   };
   codex-bin-aarch64-linux = {
     pname = "codex-bin-aarch64-linux";
-    version = "0.177.3";
+    version = "0.177.4";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.177.3/codex-package-aarch64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-osyAy4T3KSFtDFIwSss1jN5vCJmxUwa7yB6ZXs7lUAI=";
+      url = "https://releases.openai.com/codex/releases/0.177.4/codex-package-aarch64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-cI+lU68AuwztNpW01GFReicnSqlbsNRDEGHnH5YsD5Q=";
     };
   };
   codex-bin-x86_64-darwin = {
     pname = "codex-bin-x86_64-darwin";
-    version = "0.177.3";
+    version = "0.177.4";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.177.3/codex-package-x86_64-apple-darwin.tar.gz";
-      sha256 = "sha256-QNtRlZX+OO0ZMCnLsA1JI01hL0pmHLU+ZnjbbU6To4k=";
+      url = "https://releases.openai.com/codex/releases/0.177.4/codex-package-x86_64-apple-darwin.tar.gz";
+      sha256 = "sha256-Liq3Mx/yO1jCyzoW2ei2P/2v5n8ga4G4+CcCsGVR8Ys=";
     };
   };
   codex-bin-x86_64-linux = {
     pname = "codex-bin-x86_64-linux";
-    version = "0.177.3";
+    version = "0.177.4";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.177.3/codex-package-x86_64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-OFrSO6blyD/s09uo4B8Dsao/htGD4IKKDnr4aZ8NuFA=";
+      url = "https://releases.openai.com/codex/releases/0.177.4/codex-package-x86_64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-VyPFHHFTLtSxT4QqE3ixZi7IkxZGE/Y5qmGmvbEySOk=";
     };
   };
   duckstation = {
@@ -179,13 +179,13 @@
   };
   pod-hub = {
     pname = "pod-hub";
-    version = "v2.2.0";
+    version = "v2.2.1";
     src = fetchFromGitHub {
       owner = "jigaowan";
       repo = "pod-hub";
-      rev = "v2.2.0";
+      rev = "v2.2.1";
       fetchSubmodules = false;
-      sha256 = "sha256-iiru6st+gsbvMJ4dhy7B8c0vke/PbmczgLTqqQ4LQQw=";
+      sha256 = "sha256-Pjwu7aqFklkOGVou3qFEeTUEsUnsR043HF7n9WXtEd0=";
     };
   };
   proton-cachyos = {
