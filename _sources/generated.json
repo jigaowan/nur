@@ -8,11 +8,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-tBDbGqngR2x8RDKdE9EeaufJ/mhk68kM6CNJ2UV/qGw=",
+            "sha256": "sha256-E55gNhB69Vp+oIWrlt+FNuCt+fD/Nq+kW8o3s0Tv254=",
             "type": "url",
-            "url": "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v0.16.5/Exiled-Exchange-2-0.16.5.AppImage"
+            "url": "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v1.0.101/Exiled-Exchange-2-1.0.101.AppImage"
         },
-        "version": "0.16.5"
+        "version": "1.0.101"
     },
     "antigravity-cli-aarch64-darwin": {
         "cargoLock": null,
@@ -209,11 +209,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-vVR2/10vqhQ1J/BUxDBd9ZHBZ5WLdw6qkMSsN8txrC0=",
+            "sha256": "sha256-0Qghx8s0fvuBR90U22oAl/LvKknLj6scJE6P4QU3bj4=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6343/magpie-darwin-arm64.dmg"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6446/magpie-darwin-arm64.dmg"
         },
-        "version": "0.1.6343"
+        "version": "0.1.6446"
     },
     "magpie-aarch64-linux": {
         "cargoLock": null,
@@ -224,11 +224,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-EIHYdn5Td+daVouJDk7I9gQi49zO6jKIfKM4PbHt4jw=",
+            "sha256": "sha256-AmpH1hPL1l2xyoA4OhNQIDwZUv2rDvUFH0OoFpNV5E0=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6343/magpie-linux-arm64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6446/magpie-linux-arm64"
         },
-        "version": "0.1.6343"
+        "version": "0.1.6446"
     },
     "magpie-cli-aarch64-darwin": {
         "cargoLock": null,
@@ -239,11 +239,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-rkmq/pzfxQnPsZCB3QAtBwVvEtwQ9vgXy/rF4dCM5Us=",
+            "sha256": "sha256-fkNE/hJ4tsVnOhkw7+v+dIr+Toc/Omsw9lg/RpQadRc=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6343/magpie-cli-darwin-arm64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6446/magpie-cli-darwin-arm64"
         },
-        "version": "0.1.6343"
+        "version": "0.1.6446"
     },
     "magpie-cli-aarch64-linux": {
         "cargoLock": null,
@@ -254,11 +254,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-UU/Y/kqiIEA5N1FgP70+TpfL5wDlUmY5VJVCiYQyUe0=",
+            "sha256": "sha256-gaSbZI6bj9OeQPlzOHTgx/P9NiyY4MuTW47nGL5TwHk=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6343/magpie-cli-linux-arm64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6446/magpie-cli-linux-arm64"
         },
-        "version": "0.1.6343"
+        "version": "0.1.6446"
     },
     "magpie-cli-x86_64-darwin": {
         "cargoLock": null,
@@ -269,11 +269,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-cZXme+7BrnRVpbH/IlOZHKCT5vwRUi97E5qqO68pHB0=",
+            "sha256": "sha256-cjyTUD2Gt1idE+YJ2s6Xmf5p7L7Gj3JSj2GfnPDNYJo=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6343/magpie-cli-darwin-amd64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6446/magpie-cli-darwin-amd64"
         },
-        "version": "0.1.6343"
+        "version": "0.1.6446"
     },
     "magpie-cli-x86_64-linux": {
         "cargoLock": null,
@@ -284,11 +284,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-POZhecPfdG7SGoPsNUGsSXcVG5hyVv6oUpMIG+CDvg0=",
+            "sha256": "sha256-FKTY5SLzXV9tdViQIEa0Qfkc6Zd8NU9svDXV6XPWF5k=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6343/magpie-cli-linux-amd64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6446/magpie-cli-linux-amd64"
         },
-        "version": "0.1.6343"
+        "version": "0.1.6446"
     },
     "magpie-x86_64-linux": {
         "cargoLock": null,
@@ -299,11 +299,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-0kQ51Srg+xoUmTnXM+1K5hark32+6sFdL2fM8Cj3cJk=",
+            "sha256": "sha256-YxqfrgdBfiYfK/BL84XvNOX7Uk7qicRoM9yDBFwtiss=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6343/magpie-linux-amd64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6446/magpie-linux-amd64"
         },
-        "version": "0.1.6343"
+        "version": "0.1.6446"
     },
     "path-of-building": {
         "cargoLock": null,
@@ -350,11 +350,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-NeFuq2NnJOPteqji28M+uOEC4MY7vCi1o5r1RMddW9M=",
+            "sha256": "sha256-1DVVtQvzMyRL08Y3KHMBqGcD+PhZHW6dw3Mjvpux40s=",
             "type": "url",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64.tar.xz"
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64.tar.xz"
         },
-        "version": "cachyos-11.0-20261015-slr"
+        "version": "cachyos-11.0-20261203-slr"
     },
     "proton-cachyos-x86_64-v3": {
         "cargoLock": null,
@@ -365,11 +365,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-TxJb19LHJNx9LQVTykLxjGcCKmAG6GKf5/eNFgqevfs=",
+            "sha256": "sha256-81GiyylbgexgKtoL9WND2oI8Sb2FYsloA2L3BY7okuI=",
             "type": "url",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64_v3.tar.xz"
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz"
         },
-        "version": "cachyos-11.0-20261015-slr"
+        "version": "cachyos-11.0-20261203-slr"
     },
     "proton-wineland": {
         "cargoLock": null,
