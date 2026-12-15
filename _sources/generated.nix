@@ -16,34 +16,34 @@
   };
   antigravity-cli-aarch64-darwin = {
     pname = "antigravity-cli-aarch64-darwin";
-    version = "1.5.30";
+    version = "1.5.31";
     src = fetchurl {
-      url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_mac_arm64.tar.gz";
-      sha256 = "sha256-whEEPb/ceIPdk75mjN2wZ3+5Xd/q61oUpzIBbIdVu14=";
+      url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_mac_arm64.tar.gz";
+      sha256 = "sha256-NHUtt4zuDoRvIlOF7Z2NXbAhoGwQZ1hji3eP3M3WXVE=";
     };
   };
   antigravity-cli-aarch64-linux = {
     pname = "antigravity-cli-aarch64-linux";
-    version = "1.5.30";
+    version = "1.5.31";
     src = fetchurl {
-      url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_linux_arm64.tar.gz";
-      sha256 = "sha256-fgPNW6eW5O4slh4whaH+ZWHnu1VOXyf0x1NRccM+0ZI=";
+      url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_linux_arm64.tar.gz";
+      sha256 = "sha256-ghqo7TP8SUtT8Xixp3tvuem7tP0/nkHqMvtt7Rm+TQg=";
     };
   };
   antigravity-cli-x86_64-darwin = {
     pname = "antigravity-cli-x86_64-darwin";
-    version = "1.5.30";
+    version = "1.5.31";
     src = fetchurl {
-      url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_mac_x64.tar.gz";
-      sha256 = "sha256-NVG/M0o/QIpb8aIItjlo4vpeYYQ9TlXT6BgMGcwC3LU=";
+      url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_mac_x64.tar.gz";
+      sha256 = "sha256-qU0sTwxZOMn/fccp/w3BnLb7Ka9JwFNPXJnzQKdfabY=";
     };
   };
   antigravity-cli-x86_64-linux = {
     pname = "antigravity-cli-x86_64-linux";
-    version = "1.5.30";
+    version = "1.5.31";
     src = fetchurl {
-      url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_linux_x64.tar.gz";
-      sha256 = "sha256-cW9K88cUkstrQqcbzjnM5/hhwwH2kZulNIwpWtsDYGA=";
+      url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_linux_x64.tar.gz";
+      sha256 = "sha256-Wqi371/pxdAIv87rnbatlRn1pL5LMtFXEeWZHpE40HY=";
     };
   };
   anytls-go = {
@@ -115,58 +115,58 @@
   };
   magpie = {
     pname = "magpie";
-    version = "0.1.6469";
+    version = "0.1.6584";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6469/magpie-darwin-arm64.dmg";
-      sha256 = "sha256-V7VZO0VDpOKzpljJ8O5IqbPCJC0jXTCAXG6VgXvJ7N0=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6584/magpie-darwin-arm64.dmg";
+      sha256 = "sha256-1jS2ApgMf+jRwUN9spt2bbhaSThgc9t36lcTXWGjZcE=";
     };
   };
   magpie-aarch64-linux = {
     pname = "magpie-aarch64-linux";
-    version = "0.1.6469";
+    version = "0.1.6584";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6469/magpie-linux-arm64";
-      sha256 = "sha256-/9X3XkL4cLAx+LQw/vUtHkEA4wfWGMKbuyU1aPPuH04=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6584/magpie-linux-arm64";
+      sha256 = "sha256-zhgL+8ODl5R+upo8kQZJw2ZFWdAEdYQn9kaCURR0XE4=";
     };
   };
   magpie-cli-aarch64-darwin = {
     pname = "magpie-cli-aarch64-darwin";
-    version = "0.1.6469";
+    version = "0.1.6584";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6469/magpie-cli-darwin-arm64";
-      sha256 = "sha256-UgrSGwA7By2NIR6iRa01T93y9VsoOe1ynNEV3MsB11s=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6584/magpie-cli-darwin-arm64";
+      sha256 = "sha256-lnExlkAlW/igfQO8yn7aqivUh4Ry3UtAvC/sNEyR5h4=";
     };
   };
   magpie-cli-aarch64-linux = {
     pname = "magpie-cli-aarch64-linux";
-    version = "0.1.6469";
+    version = "0.1.6584";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6469/magpie-cli-linux-arm64";
-      sha256 = "sha256-XqUA0OgdI37DTXKXZ93ihB/IrP2yFRJTSNV6XL4mL3w=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6584/magpie-cli-linux-arm64";
+      sha256 = "sha256-ggbFEfiHVRdU7hi+aKJGg8Y47sF/RflyMM6+3eLDUpg=";
     };
   };
   magpie-cli-x86_64-darwin = {
     pname = "magpie-cli-x86_64-darwin";
-    version = "0.1.6469";
+    version = "0.1.6584";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6469/magpie-cli-darwin-amd64";
-      sha256 = "sha256-P9G6rLklUu0UYI2PyTktVFXhClgRPKdJvWZWxKvxGqM=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6584/magpie-cli-darwin-amd64";
+      sha256 = "sha256-lbQvpW72XKbnKuU5OAZV9bThF2wn4Vo1olH7vKJSrBU=";
     };
   };
   magpie-cli-x86_64-linux = {
     pname = "magpie-cli-x86_64-linux";
-    version = "0.1.6469";
+    version = "0.1.6584";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6469/magpie-cli-linux-amd64";
-      sha256 = "sha256-o096uucxkixI2rEUusgY4L1dl0XcZ0cSQAxaZBsOrUE=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6584/magpie-cli-linux-amd64";
+      sha256 = "sha256-41j4pfkRj19MEmxVBKtw+RGDw/mdJzS981JyoYnfHS8=";
     };
   };
   magpie-x86_64-linux = {
     pname = "magpie-x86_64-linux";
-    version = "0.1.6469";
+    version = "0.1.6584";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6469/magpie-linux-amd64";
-      sha256 = "sha256-gl48rr/V10DmRPxEQNGMps0nW5z/vJPpIo1b0ETi+BQ=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6584/magpie-linux-amd64";
+      sha256 = "sha256-tXmRMxw7lrlbSPTJnuJ8KkcyUmiNIYXfESQOWK5/7rc=";
     };
   };
   path-of-building = {
