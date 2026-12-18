@@ -67,10 +67,10 @@
   };
   cloudflare-cf = {
     pname = "cloudflare-cf";
-    version = "1.1.0";
+    version = "1.2.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/cf/-/cf-1.1.0.tgz";
-      sha256 = "sha256-wYLtRZguI/UO6I8MdWArikDXdaa4R/K3xPBf543B4IE=";
+      url = "https://registry.npmjs.org/cf/-/cf-1.2.0.tgz";
+      sha256 = "sha256-rBLVCjH+UTWcKYYyz5p0ZwGUNm2/QUvPssMEuZkHqVE=";
     };
   };
   codex-bin-aarch64-darwin = {
@@ -115,58 +115,58 @@
   };
   magpie = {
     pname = "magpie";
-    version = "0.1.6651";
+    version = "0.1.6689";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6651/magpie-darwin-arm64.dmg";
-      sha256 = "sha256-nwlpixth+F+KwV45qVg3+dpnQlOp2RkvwWw/ZS0ekqM=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6689/magpie-darwin-arm64.dmg";
+      sha256 = "sha256-qEal7Ejw2sb7mzLPYQRiCABM/7Qxc77ncOSdALE+IcE=";
     };
   };
   magpie-aarch64-linux = {
     pname = "magpie-aarch64-linux";
-    version = "0.1.6651";
+    version = "0.1.6689";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6651/magpie-linux-arm64";
-      sha256 = "sha256-oe+0WoyeoXqAjcOt2ZKCEFdg8fp/25IJtQbhqV5RQ0s=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6689/magpie-linux-arm64";
+      sha256 = "sha256-4c0vT56zkk2ArcywhmUjIMYkSeLk17RvdwYB89HISJQ=";
     };
   };
   magpie-cli-aarch64-darwin = {
     pname = "magpie-cli-aarch64-darwin";
-    version = "0.1.6651";
+    version = "0.1.6689";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6651/magpie-cli-darwin-arm64";
-      sha256 = "sha256-gfNKpp2I1QcK94tWcDKIiRxMg5+odZrk34xocKSyT5o=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6689/magpie-cli-darwin-arm64";
+      sha256 = "sha256-SLWkrHM81liqD8oeW705+qyEg3Ul0xoJ2bAFhRWyy9U=";
     };
   };
   magpie-cli-aarch64-linux = {
     pname = "magpie-cli-aarch64-linux";
-    version = "0.1.6651";
+    version = "0.1.6689";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6651/magpie-cli-linux-arm64";
-      sha256 = "sha256-Fl6Al1eTwmx/DQf3JeKmqCPnm70DOhDDu5RlbOuzlzM=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6689/magpie-cli-linux-arm64";
+      sha256 = "sha256-BogETfzCr9CJNJDZIvRLO91uKObwJ84M0911kI1wWQM=";
     };
   };
   magpie-cli-x86_64-darwin = {
     pname = "magpie-cli-x86_64-darwin";
-    version = "0.1.6651";
+    version = "0.1.6689";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6651/magpie-cli-darwin-amd64";
-      sha256 = "sha256-o2h77AyFQM8BIUkrMimYGMLe5Df//apDDp9PMgtUPXc=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6689/magpie-cli-darwin-amd64";
+      sha256 = "sha256-TMm7boCvLeY8rCtNMUlGlIEHerW9kFN+NdsJnSS8EIo=";
     };
   };
   magpie-cli-x86_64-linux = {
     pname = "magpie-cli-x86_64-linux";
-    version = "0.1.6651";
+    version = "0.1.6689";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6651/magpie-cli-linux-amd64";
-      sha256 = "sha256-2o/BNkYAcjQVxhA5MqCrt4tapiO36utVmA6Kb/GTvXI=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6689/magpie-cli-linux-amd64";
+      sha256 = "sha256-m4QGsxxfIYmxPJr2RYrlhe+1crVYnzjTmz1svc4u9MQ=";
     };
   };
   magpie-x86_64-linux = {
     pname = "magpie-x86_64-linux";
-    version = "0.1.6651";
+    version = "0.1.6689";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6651/magpie-linux-amd64";
-      sha256 = "sha256-04EMHNg2Ja6fzEwqy7/u2uCrg0ACMKpd1vqapXUGQgE=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.6689/magpie-linux-amd64";
+      sha256 = "sha256-Te66FpHCJfSpPpuD6vCyFn4FvY+geVNqBzBnaOlFhpg=";
     };
   };
   path-of-building = {
