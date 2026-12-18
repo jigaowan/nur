@@ -107,10 +107,10 @@
   };
   duckstation = {
     pname = "duckstation";
-    version = "20261212.0239-eacdc86";
+    version = "20261218.0314-14147d0";
     src = fetchurl {
-      url = "https://github.com/jigaowan/binary-mirror/releases/download/duckstation%2F20261212.0239-eacdc86/DuckStation-x64.AppImage";
-      sha256 = "sha256-6s3IZ3vyKJdkXylpyX8UEdpXfXEX/WNPwoJLE5JvgCY=";
+      url = "https://github.com/jigaowan/binary-mirror/releases/download/duckstation%2F20261218.0314-14147d0/DuckStation-x64.AppImage";
+      sha256 = "sha256-FBR9Dd52NPFUpa5Af3OOUOCLprS219N0wDK5oVXV+O8=";
     };
   };
   magpie = {
