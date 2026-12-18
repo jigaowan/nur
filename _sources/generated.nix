@@ -8,10 +8,10 @@
 {
   Exiled-Exchange-2 = {
     pname = "Exiled-Exchange-2";
-    version = "1.0.103";
+    version = "1.0.104";
     src = fetchurl {
-      url = "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v1.0.103/Exiled-Exchange-2-1.0.103.AppImage";
-      sha256 = "sha256-bf1ymSb9cSmQhPYCEtAv8gqIhDFUeNfIfYMF0f92VM4=";
+      url = "https://github.com/Kvan7/Exiled-Exchange-2/releases/download/v1.0.104/Exiled-Exchange-2-1.0.104.AppImage";
+      sha256 = "sha256-P6Rr0jtXna3up4A0bQtVuJwF6jMqozMjUKo0ULJ7eZY=";
     };
   };
   antigravity-cli-aarch64-darwin = {
@@ -75,34 +75,34 @@
   };
   codex-bin-aarch64-darwin = {
     pname = "codex-bin-aarch64-darwin";
-    version = "0.178.0";
+    version = "0.179.0";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.178.0/codex-package-aarch64-apple-darwin.tar.gz";
-      sha256 = "sha256-oDlSBiTukFEXPBHYjEajYj2IIOFzFRdlhlc7LTtlH4o=";
+      url = "https://releases.openai.com/codex/releases/0.179.0/codex-package-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-9d2vfUYHnAEpyWp/M4qqRXINwB/wwnNUwhHnvu7MkzM=";
     };
   };
   codex-bin-aarch64-linux = {
     pname = "codex-bin-aarch64-linux";
-    version = "0.178.0";
+    version = "0.179.0";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.178.0/codex-package-aarch64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-v/g5t6PpLnOzJY8+31xRjOLBTSVUFDDx50+Luy/K61w=";
+      url = "https://releases.openai.com/codex/releases/0.179.0/codex-package-aarch64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-LgMSSnO9BeMy/KHYK+zNzcBYkOw2KfupGapARL7H0Xk=";
     };
   };
   codex-bin-x86_64-darwin = {
     pname = "codex-bin-x86_64-darwin";
-    version = "0.178.0";
+    version = "0.179.0";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.178.0/codex-package-x86_64-apple-darwin.tar.gz";
-      sha256 = "sha256-Y1Dga01m5qk72I60fbiKjyCBoyWmfTp2djUTyEMdGHA=";
+      url = "https://releases.openai.com/codex/releases/0.179.0/codex-package-x86_64-apple-darwin.tar.gz";
+      sha256 = "sha256-UBDZn/dmQFkigO8amvS3hOp90DW63coDiUvDKJLAP2E=";
     };
   };
   codex-bin-x86_64-linux = {
     pname = "codex-bin-x86_64-linux";
-    version = "0.178.0";
+    version = "0.179.0";
     src = fetchurl {
-      url = "https://releases.openai.com/codex/releases/0.178.0/codex-package-x86_64-unknown-linux-musl.tar.gz";
-      sha256 = "sha256-STYm1hi6SGyTItJz9HXSirVdRTAcSCfxSLcCo5N3qE0=";
+      url = "https://releases.openai.com/codex/releases/0.179.0/codex-package-x86_64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-QVvdEVKZm21Uw2mG+48Lb88O1t/R/eq28xNyc88es88=";
     };
   };
   duckstation = {
@@ -179,13 +179,13 @@
   };
   pod-hub = {
     pname = "pod-hub";
-    version = "v2.2.1";
+    version = "v2.3.0";
     src = fetchFromGitHub {
       owner = "jigaowan";
       repo = "pod-hub";
-      rev = "v2.2.1";
+      rev = "v2.3.0";
       fetchSubmodules = false;
-      sha256 = "sha256-Pjwu7aqFklkOGVou3qFEeTUEsUnsR043HF7n9WXtEd0=";
+      sha256 = "sha256-3kt56vAChfF9bxG/ZJKwbbhVzedqXWgR6eWSmxtULTo=";
     };
   };
   proton-cachyos = {
@@ -249,13 +249,13 @@
   };
   simslim = {
     pname = "simslim";
-    version = "v0.17.0";
+    version = "v0.18.0";
     src = fetchFromGitHub {
       owner = "MobAI-App";
       repo = "simslim";
-      rev = "v0.17.0";
+      rev = "v0.18.0";
       fetchSubmodules = false;
-      sha256 = "sha256-RGXTbbMf/uBov6a2RkwAEfV799DkMFo+yNi+WhSEma4=";
+      sha256 = "sha256-+L5vk685i3yDETeFmBZgpCZr8ZUhbQXzJ4ThWcYSxEY=";
     };
   };
   yt-dlp = {
