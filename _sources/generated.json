@@ -119,11 +119,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-rBLVCjH+UTWcKYYyz5p0ZwGUNm2/QUvPssMEuZkHqVE=",
+            "sha256": "sha256-VdufdCQ9BgbFlzT3NrVGa2ECPHvmC0ug7Q8SzteTIJk=",
             "type": "url",
-            "url": "https://registry.npmjs.org/cf/-/cf-1.2.0.tgz"
+            "url": "https://registry.npmjs.org/cf/-/cf-1.3.0.tgz"
         },
-        "version": "1.2.0"
+        "version": "1.3.0"
     },
     "codex-bin-aarch64-darwin": {
         "cargoLock": null,
@@ -334,12 +334,12 @@
             "name": null,
             "owner": "jigaowan",
             "repo": "pod-hub",
-            "rev": "v2.3.0",
-            "sha256": "sha256-3kt56vAChfF9bxG/ZJKwbbhVzedqXWgR6eWSmxtULTo=",
+            "rev": "v2.3.1",
+            "sha256": "sha256-smbeo4fCVZYAFJuvRcxnMBG9w38zRpHvtR0ffzZBQhw=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v2.3.0"
+        "version": "v2.3.1"
     },
     "proton-cachyos": {
         "cargoLock": null,

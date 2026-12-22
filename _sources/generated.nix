@@ -67,10 +67,10 @@
   };
   cloudflare-cf = {
     pname = "cloudflare-cf";
-    version = "1.2.0";
+    version = "1.3.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/cf/-/cf-1.2.0.tgz";
-      sha256 = "sha256-rBLVCjH+UTWcKYYyz5p0ZwGUNm2/QUvPssMEuZkHqVE=";
+      url = "https://registry.npmjs.org/cf/-/cf-1.3.0.tgz";
+      sha256 = "sha256-VdufdCQ9BgbFlzT3NrVGa2ECPHvmC0ug7Q8SzteTIJk=";
     };
   };
   codex-bin-aarch64-darwin = {
@@ -179,13 +179,13 @@
   };
   pod-hub = {
     pname = "pod-hub";
-    version = "v2.3.0";
+    version = "v2.3.1";
     src = fetchFromGitHub {
       owner = "jigaowan";
       repo = "pod-hub";
-      rev = "v2.3.0";
+      rev = "v2.3.1";
       fetchSubmodules = false;
-      sha256 = "sha256-3kt56vAChfF9bxG/ZJKwbbhVzedqXWgR6eWSmxtULTo=";
+      sha256 = "sha256-smbeo4fCVZYAFJuvRcxnMBG9w38zRpHvtR0ffzZBQhw=";
     };
   };
   proton-cachyos = {
