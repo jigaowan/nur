@@ -67,10 +67,10 @@
   };
   cloudflare-cf = {
     pname = "cloudflare-cf";
-    version = "1.3.0";
+    version = "1.4.0";
     src = fetchurl {
-      url = "https://registry.npmjs.org/cf/-/cf-1.3.0.tgz";
-      sha256 = "sha256-VdufdCQ9BgbFlzT3NrVGa2ECPHvmC0ug7Q8SzteTIJk=";
+      url = "https://registry.npmjs.org/cf/-/cf-1.4.0.tgz";
+      sha256 = "sha256-p6L2TgBDV1qV2EPoQ6TQnSOiFoUt3C/1EjODcz6pDsU=";
     };
   };
   codex-bin-aarch64-darwin = {
@@ -115,58 +115,58 @@
   };
   magpie = {
     pname = "magpie";
-    version = "0.1.7204";
+    version = "0.1.7257";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7204/magpie-darwin-arm64.dmg";
-      sha256 = "sha256-u0lmJr0QtzMtQ75TqPvLmTgIT13CDVdSmouPJSifESE=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7257/magpie-darwin-arm64.dmg";
+      sha256 = "sha256-yXeKMzVsZmu3Vx1Ncg/Y41VMCbIkHhkXNG7qn3X4P7c=";
     };
   };
   magpie-aarch64-linux = {
     pname = "magpie-aarch64-linux";
-    version = "0.1.7204";
+    version = "0.1.7257";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7204/magpie-linux-arm64";
-      sha256 = "sha256-EvsBVZR2sLEzCiJ5hV0KNKkTmdLn6LwSybYmlr4lZos=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7257/magpie-linux-arm64";
+      sha256 = "sha256-PvKyWLKrGa7sHyXNcoHK4uxdjyAAeJQcphpVdfWrn5M=";
     };
   };
   magpie-cli-aarch64-darwin = {
     pname = "magpie-cli-aarch64-darwin";
-    version = "0.1.7204";
+    version = "0.1.7257";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7204/magpie-cli-darwin-arm64";
-      sha256 = "sha256-g/cDou1TOIai31CXCO1FWN8A0uCg2MR0vbyAh6HaRew=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7257/magpie-cli-darwin-arm64";
+      sha256 = "sha256-qQd5T2b1lCDDncpyb/VLJpUkbJblSYMcKILTzQSY2eo=";
     };
   };
   magpie-cli-aarch64-linux = {
     pname = "magpie-cli-aarch64-linux";
-    version = "0.1.7204";
+    version = "0.1.7257";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7204/magpie-cli-linux-arm64";
-      sha256 = "sha256-wav++H+NQ1tLC5k26X8wrkzCQxThxQ5XafMJnbBiwiY=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7257/magpie-cli-linux-arm64";
+      sha256 = "sha256-JWUqYySVrcVxIAh2l8XxAxFFRensajSBYidDB7YUTv0=";
     };
   };
   magpie-cli-x86_64-darwin = {
     pname = "magpie-cli-x86_64-darwin";
-    version = "0.1.7204";
+    version = "0.1.7257";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7204/magpie-cli-darwin-amd64";
-      sha256 = "sha256-YILsvH0z6Ipv19GYp8LpOeLqC42/g2FG03cKRU9UtQo=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7257/magpie-cli-darwin-amd64";
+      sha256 = "sha256-0lJtDYealvx4k4FT4lehBNlz7RFu95MeQBi65IvYD6I=";
     };
   };
   magpie-cli-x86_64-linux = {
     pname = "magpie-cli-x86_64-linux";
-    version = "0.1.7204";
+    version = "0.1.7257";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7204/magpie-cli-linux-amd64";
-      sha256 = "sha256-kppiqDP3LrBxr0Vh95/EBYROOaZ1MpiOHqgQf/ggc/k=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7257/magpie-cli-linux-amd64";
+      sha256 = "sha256-+BPlH2QKs4M7Vup4/rEr3B1xhWREfLgx/JO/rE32u40=";
     };
   };
   magpie-x86_64-linux = {
     pname = "magpie-x86_64-linux";
-    version = "0.1.7204";
+    version = "0.1.7257";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7204/magpie-linux-amd64";
-      sha256 = "sha256-2iEkAygesAUWvojUs+1LfJ4lHA2XwW/KLy1400/JRh4=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7257/magpie-linux-amd64";
+      sha256 = "sha256-qGrBNkfz4BpyHkhHiLYY+srUTSaDMT/FCKMY1XVUMyM=";
     };
   };
   path-of-building = {
@@ -249,13 +249,13 @@
   };
   simslim = {
     pname = "simslim";
-    version = "v0.18.1";
+    version = "v0.19.0";
     src = fetchFromGitHub {
       owner = "MobAI-App";
       repo = "simslim";
-      rev = "v0.18.1";
+      rev = "v0.19.0";
       fetchSubmodules = false;
-      sha256 = "sha256-hKES1KMKlNa3BvhUAwuBkscA9F50SnFFFyuHJ+0wb+Y=";
+      sha256 = "sha256-Fg0rZvrML3XmkFGl25PS0HLeM96PgloNzbm3AKzpRcY=";
     };
   };
   yt-dlp = {
