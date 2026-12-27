@@ -115,58 +115,58 @@
   };
   magpie = {
     pname = "magpie";
-    version = "0.1.7799";
+    version = "0.1.7831";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7799/magpie-darwin-arm64.dmg";
-      sha256 = "sha256-QrYnbOTgYjZmR209Og3mPOw9x4TsiWaULQYnlHfdEz4=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7831/magpie-darwin-arm64.dmg";
+      sha256 = "sha256-No8Sc5blQ/QNWxWL2or0p+sCb6PKS3aZ10OGP7r6lE4=";
     };
   };
   magpie-aarch64-linux = {
     pname = "magpie-aarch64-linux";
-    version = "0.1.7799";
+    version = "0.1.7831";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7799/magpie-linux-arm64";
-      sha256 = "sha256-YKln0N0RAJE98jHkJ7nTrZEGcSrRU2p+y9vaLrHIJBM=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7831/magpie-linux-arm64";
+      sha256 = "sha256-BSa5GiBaGDo/VwyFSF9A0n9rU0dRb4tFuehW2/D14uA=";
     };
   };
   magpie-cli-aarch64-darwin = {
     pname = "magpie-cli-aarch64-darwin";
-    version = "0.1.7799";
+    version = "0.1.7831";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7799/magpie-cli-darwin-arm64";
-      sha256 = "sha256-yhMlUVYpx5Ej+5IhrQaJDmK8B5u450HPppeXT5j/LNk=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7831/magpie-cli-darwin-arm64";
+      sha256 = "sha256-lqI0pmdKlNyJQmRK8aOS6ZbYeY37pnPzN0BF4JrvjJU=";
     };
   };
   magpie-cli-aarch64-linux = {
     pname = "magpie-cli-aarch64-linux";
-    version = "0.1.7799";
+    version = "0.1.7831";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7799/magpie-cli-linux-arm64";
-      sha256 = "sha256-ftgaM4QEzcbIyrS1f5F95EzdUZPh6yq8QFKI+q5jAQ0=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7831/magpie-cli-linux-arm64";
+      sha256 = "sha256-uyN2z8l0kTWT4PpZuEOuxO6rU77xD1QJGuiw0iRWNxM=";
     };
   };
   magpie-cli-x86_64-darwin = {
     pname = "magpie-cli-x86_64-darwin";
-    version = "0.1.7799";
+    version = "0.1.7831";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7799/magpie-cli-darwin-amd64";
-      sha256 = "sha256-PAgBER6ovbrTrYhZ21XsnDuzpMr/dOA2UFaMg7qgsa0=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7831/magpie-cli-darwin-amd64";
+      sha256 = "sha256-TA9G0YRS6t716rCQahakbOcQZzNVTjqtFr14AmQkh6o=";
     };
   };
   magpie-cli-x86_64-linux = {
     pname = "magpie-cli-x86_64-linux";
-    version = "0.1.7799";
+    version = "0.1.7831";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7799/magpie-cli-linux-amd64";
-      sha256 = "sha256-ZUBFx4GxB5G84chrxaI/+XMpXE59FSVePHriFf1z478=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7831/magpie-cli-linux-amd64";
+      sha256 = "sha256-ICCWybfcquqNbmAxRgSypjo7alexhv85jvyRkh1yImU=";
     };
   };
   magpie-x86_64-linux = {
     pname = "magpie-x86_64-linux";
-    version = "0.1.7799";
+    version = "0.1.7831";
     src = fetchurl {
-      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7799/magpie-linux-amd64";
-      sha256 = "sha256-WXQ8D177VqxKago/jD8mWo1ScYoc82OJSChJ/bS1dcs=";
+      url = "https://github.com/yetone/magpie-releases/releases/download/v0.1.7831/magpie-linux-amd64";
+      sha256 = "sha256-5wge7TF4+1ZrKMoxNOVI2d80KoXnoVV9DxHNS5IkASM=";
     };
   };
   path-of-building = {
@@ -249,13 +249,13 @@
   };
   simslim = {
     pname = "simslim";
-    version = "v0.19.0";
+    version = "v0.19.1";
     src = fetchFromGitHub {
       owner = "MobAI-App";
       repo = "simslim";
-      rev = "v0.19.0";
+      rev = "v0.19.1";
       fetchSubmodules = false;
-      sha256 = "sha256-Fg0rZvrML3XmkFGl25PS0HLeM96PgloNzbm3AKzpRcY=";
+      sha256 = "sha256-rNmydPCzoq5zQVkveC0NQaqpppz1b+Maf/ZXL1E69/E=";
     };
   };
   yt-dlp = {
