@@ -209,11 +209,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-0Y0CucBVIFTEwfbqJ/tvrl1AtfBiktH1gyZ81DnPos8=",
+            "sha256": "sha256-TPeHPte7KEVV2FyjrsqDrx1rS1yNqDJ0+llKIvNcyFc=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7860/magpie-darwin-arm64.dmg"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7906/magpie-darwin-arm64.dmg"
         },
-        "version": "0.1.7860"
+        "version": "0.1.7906"
     },
     "magpie-aarch64-linux": {
         "cargoLock": null,
@@ -224,11 +224,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-a075CUpx6Uz/5R2PG8gIM5myYb2/gzQqIZTXXE//s9c=",
+            "sha256": "sha256-/NG/wUDQPjUIaBkLYF4Z9UDMy6D40gVVVTYoBCtTbgk=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7860/magpie-linux-arm64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7906/magpie-linux-arm64"
         },
-        "version": "0.1.7860"
+        "version": "0.1.7906"
     },
     "magpie-cli-aarch64-darwin": {
         "cargoLock": null,
@@ -239,11 +239,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-PQEw/zTms8pXMQc6LBJrUO9Go5uobwyzMfLwKIg6y8s=",
+            "sha256": "sha256-mTD57iiEErh1pu1YNx7ecT+Uuyp8HnMPC+8fGxzH39U=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7860/magpie-cli-darwin-arm64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7906/magpie-cli-darwin-arm64"
         },
-        "version": "0.1.7860"
+        "version": "0.1.7906"
     },
     "magpie-cli-aarch64-linux": {
         "cargoLock": null,
@@ -254,11 +254,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-XMLK8SyDs3NBeL8BLRGqLcyHoIE6K6zEvcuHPL2p22U=",
+            "sha256": "sha256-F29eG4tRePTORD22JX9FLwqhOgsgQvTevd2x4ny1JDI=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7860/magpie-cli-linux-arm64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7906/magpie-cli-linux-arm64"
         },
-        "version": "0.1.7860"
+        "version": "0.1.7906"
     },
     "magpie-cli-x86_64-darwin": {
         "cargoLock": null,
@@ -269,11 +269,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-XEKsE3MwnOAZIqRV3atDi56f8WWx/o86U9PPayOGb+0=",
+            "sha256": "sha256-0gzFRBLI6eY5EH5T8kzKgav4cuaOAGUzXMJ7PjtC98E=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7860/magpie-cli-darwin-amd64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7906/magpie-cli-darwin-amd64"
         },
-        "version": "0.1.7860"
+        "version": "0.1.7906"
     },
     "magpie-cli-x86_64-linux": {
         "cargoLock": null,
@@ -284,11 +284,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-2uZ5phD9VcZe298xSoiY1FO58gleZwneOlH4FBFJ+Ok=",
+            "sha256": "sha256-zQ4MKnTUNbUOaacb2+kASrwFkl3ZtQj06osW1AxZ7CU=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7860/magpie-cli-linux-amd64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7906/magpie-cli-linux-amd64"
         },
-        "version": "0.1.7860"
+        "version": "0.1.7906"
     },
     "magpie-x86_64-linux": {
         "cargoLock": null,
@@ -299,11 +299,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-YkOZlivepGmM4xj64JO+fJk8cavyG6UxLaxWXe0xUHI=",
+            "sha256": "sha256-PpoOmfv/U7n7F8zt61mXTgndu4hCq/154qU/a1syMmY=",
             "type": "url",
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7860/magpie-linux-amd64"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7906/magpie-linux-amd64"
         },
-        "version": "0.1.7860"
+        "version": "0.1.7906"
     },
     "path-of-building": {
         "cargoLock": null,
