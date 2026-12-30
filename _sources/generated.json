@@ -416,6 +416,21 @@
         },
         "version": "1.0.2-2522"
     },
+    "roamrun": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "roamrun",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-mipgNRGogAZXGDbnV/DGVm+JURpd4zollMhAcHyspLQ=",
+            "type": "url",
+            "url": "https://github.com/mh-mobile/RoamRun/releases/download/v0.15.0/RoamRun-0.15.0.dmg"
+        },
+        "version": "0.15.0"
+    },
     "scanocr-client": {
         "cargoLock": null,
         "date": null,

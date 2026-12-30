@@ -228,6 +228,14 @@
       sha256 = "sha256-PaYTcPZx25odogBC5N58baJo9bFQWD9DI1iiWbfkgh0=";
     };
   };
+  roamrun = {
+    pname = "roamrun";
+    version = "0.15.0";
+    src = fetchurl {
+      url = "https://github.com/mh-mobile/RoamRun/releases/download/v0.15.0/RoamRun-0.15.0.dmg";
+      sha256 = "sha256-mipgNRGogAZXGDbnV/DGVm+JURpd4zollMhAcHyspLQ=";
+    };
+  };
   scanocr-client = {
     pname = "scanocr-client";
     version = "client/v0.1.1";

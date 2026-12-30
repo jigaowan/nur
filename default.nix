@@ -53,6 +53,7 @@ let
     yt-dlp-latest = pkgs.lib.callPackageWith allPkgs ./pkgs/yt-dlp-latest { };
     pod-hub = callPackage ./pkgs/pod-hub { yt-dlp = yt-dlp-latest; };
     rex-app = callPackage ./pkgs/rex-app { };
+    roamrun = callPackage ./pkgs/roamrun { };
   };
 in
 myPkgs
