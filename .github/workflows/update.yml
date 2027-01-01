@@ -22,7 +22,13 @@ jobs:
           nix_path: nixpkgs=channel:nixpkgs-unstable
 
       - name: Prefetch latest commits of packages
-        run: "nix run github:berberman/nvfetcher"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          keyfile=$(mktemp "$RUNNER_TEMP/nvchecker.XXXXXX")
+          trap 'rm -f "$keyfile"' EXIT
+          printf '[keys]\ngithub = "%s"\n' "$GITHUB_TOKEN" > "$keyfile"
+          nix run github:berberman/nvfetcher -- --keyfile "$keyfile"
 
       - name: Update Cloudflare CLI runtime dependencies
         run: nix shell -f '<nixpkgs>' nodejs_22 python3 -c python3 pkgs/cloudflare-cf/update.py
